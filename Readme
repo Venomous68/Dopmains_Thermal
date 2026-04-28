@@ -1,1 +1,14 @@
 
+The primary thermal design strategy for DOPAMINS is passive insulation supplemented
+by electronics self-heating, with an active heater retained as a contingency. Based
+on guidance from BEXUS technical staff at the 2026 training week, well-insulated
+experiment enclosures on BEXUS flights maintain internal temperatures well above
+operational limits without active heating, due to the near-vacuum environment at 
+float altitude ( 30 km) eliminating convective heat loss.
+
+Passive Insulation
+The internal surfaces of the outer Al 5052 panels are lined with 25 mm XPS foam
+(thermal conductivity λ = 0.033 W/(m·K)). The total enclosure surface area for the
+300 × 300 × 190 mm box is 0.408 m2
+. The steady-state conductive heat loss through
+the foam is:
