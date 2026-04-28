@@ -36,3 +36,11 @@ in the table:
 
 
 <img width="520" height="120" alt="table" src="https://github.com/user-attachments/assets/cc2972b8-ae52-46f5-b785-c3a9fbe7bc8d" />
+
+
+
+
+
+**The plot:**
+<img width="1081" height="525" alt="newplot (5)" src="https://github.com/user-attachments/assets/3ed11548-12e7-478b-94e3-db74f566078c" />
+
