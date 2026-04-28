@@ -12,3 +12,21 @@ The internal surfaces of the outer Al 5052 panels are lined with 25 mm XPS foam
 300 × 300 × 190 mm box is 0.408 m2
 . The steady-state conductive heat loss through
 the foam is:
+
+
+
+
+
+Electronics Self-Heating
+Based on the power budget in Table 4.7, the average internal power dissipation from
+all active electronics (FPGA, ADCs, amplifiers) is [to be updated with measured FPGA
+draw, currently estimated at 37.4 W average, excluding the contingency heater contribution from Table 4.7]. At thermal equilibrium, the estimated internal temperature
+at float altitude (ambient ≈ −60 ◦C) is:
+
+
+
+
+
+This is well within the operational temperature range of all components per requirement
+P-9. A summary of the thermal equilibrium for different dissipation scenarios is given
+in the table:
